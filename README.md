@@ -1,6 +1,6 @@
 # Retail and Warehouse Sales – Data Cleaning & Feature Preparation in Python
 
-## 01. Analytical Objectives
+## 01. Project Description
 
 The goal of this project is to clean a 30,000-row retail and warehouse sales dataset in Python and prepare useful columns so the data is neat, consistent, and easy to work with later.
 
@@ -121,24 +121,13 @@ This project only answers simple data-cleaning questions rather than business qu
 
 6. Saved the finished table with all 17 columns into a new CSV file.
 
-## 09. Key Metrics
-
-| Key Metric | Result | 
-| ----- | ----- | 
-| Total Rows | 30,000 | 
-| Columns Before / After | 9 before / 17 after | 
-| Missing Values Filled | 33 supplier names, 1 retail sales entry | 
-| Item Descriptions With Hyphens | 26,211 with a hyphen, 3,789 without | 
-| Lowest Values Seen | `-0.42` (retail sales), `-6.00` (retail transfers), `-3999.00` (warehouse sales) | 
-| Highest Values Seen | `2739.00` (retail sales), `1507.00` (retail transfers), `18317.00` (warehouse sales) | 
-
-## 10. Data Cleaning Methodology
+## 09. Data Cleaning Methodology
 
 * **Keep Track of Changes:** Instead of quietly deleting rows or hiding unusual values, extra columns are added so anyone using the data can see what was adjusted.
 
 * **Consistent Steps:** The same cleaning rules are applied from top to bottom so the file can be cleaned the same way again anytime.
 
-## 11. Methods used
+## 10. Methods used
 
 * Checking missing values, data types, and summary counts across the table
 
@@ -148,7 +137,7 @@ This project only answers simple data-cleaning questions rather than business qu
 
 * Splitting text patterns into separate columns and marking negative values
 
-## 12. Key Findings
+## 11. Key Findings
 
 * Only a small number of rows had missing values—33 in supplier names and 1 in retail sales.
 
@@ -156,6 +145,6 @@ This project only answers simple data-cleaning questions rather than business qu
 
 * Negative numbers show up in retail sales, retail transfers, and warehouse sales, especially in warehouse sales, so flag columns help spot them quickly.
 
-## 13. Recommendations
+## 12. Recommendations
 
 * Keep the extra flag columns when using the dataset so filled-in values and negative numbers are easy to spot.
